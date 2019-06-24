@@ -1,11 +1,11 @@
 # Static-Checker-Compiladores
 Projeto de compiladores: um Static Checker sobre a linguagem Comp2019-1
 
-O projeto de implementação da disciplina Compiladores será a construção de um Static Checker (executando as tarefas de análise léxica e análise sintática) sobre a
+O projeto de implementação da discip![](https://ibb.co/WkTwpyD)lina Compiladores será a construção de um Static Checker (executando as tarefas de análise léxica e análise sintática) sobre a
 linguagem Comp2019-1, construída pelo professor, baseada na especificação da linguagem de programação C. Observação: você não precisa entender a especificação
 completa da linguagem C para a implementação do trabalho de compiladores, você deve entender a especificação da linguagem Comp2019-1 que será detalhada a seguir.
 
-A linguagem Comp2019-1 é definida inicialmente:
+**A linguagem Comp2019-1 é definida inicialmente:**
   
    a) pela gramática formal especificada abaixo (escrita em PG) e composta de duas partes (regras sintáticas e padrões léxicos) e 
    
@@ -130,5 +130,18 @@ Os números das linhas onde o símbolo aparece pelas primeiras cinco vezes serã
 este controle de linhas não devem ser descartadas as linhas de comentários existentes no texto. Deve ser considerada a linha onde o símbolo começa para os casos em que
 um símbolo possa ser definido em mais de uma linha. Esta informação pode ser modificada durante a análise.
 
+![ ](https://ibb.co/WkTwpyD)
+
+# Definição da Gramática da Linguagem COMP2019-1 – Sintaxe dos comandos
+
+Todos os símbolos marcados em azul no texto abaixo são símbolos do alfabeto da linguagem e não da notação BNF
+Todos os não terminais marcados em vermelho são átomos da linguagem e do ponto de vista sintático devem ser considerados como
+se fossem terminais.
+Gramática para a sintaxe dos comandos:
+
+
+# Definição da Gramática da Linguagem COMP2019-1 – Padrões Léxicos de formação
+
+![ ](https://ibb.co/JKW3XSp)
 
 
