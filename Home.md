@@ -130,18 +130,22 @@ Os números das linhas onde o símbolo aparece pelas primeiras cinco vezes serã
 este controle de linhas não devem ser descartadas as linhas de comentários existentes no texto. Deve ser considerada a linha onde o símbolo começa para os casos em que
 um símbolo possa ser definido em mais de uma linha. Esta informação pode ser modificada durante a análise.
 
-![ ](https://ibb.co/WkTwpyD)
+![ ](https://i.ibb.co/QP5RjN8/Codigos.png)
 
 # Definição da Gramática da Linguagem COMP2019-1 – Sintaxe dos comandos
 
 Todos os símbolos marcados em azul no texto abaixo são símbolos do alfabeto da linguagem e não da notação BNF
 Todos os não terminais marcados em vermelho são átomos da linguagem e do ponto de vista sintático devem ser considerados como
 se fossem terminais.
-Gramática para a sintaxe dos comandos:
+**Gramática para a sintaxe dos comandos:**
+
+![ ](https://i.ibb.co/LkRTryj/hfthhft.png) 
+![ ](https://i.ibb.co/tYMs2pq/hfthhft.png) 
+
 
 
 # Definição da Gramática da Linguagem COMP2019-1 – Padrões Léxicos de formação
 
-![ ](https://ibb.co/JKW3XSp)
+![ ](https://i.ibb.co/rmKdnXp/hfthhft.png)
 
 
